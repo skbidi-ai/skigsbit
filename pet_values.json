@@ -1,0 +1,737 @@
+{
+  "french_fry_ferret": {
+    "name": "French Fry Ferret",
+    "value": "13.25Q",
+    "demand": "Medium High",
+    "last_updated": "2025-08-04T23:36:02.829000+00:00",
+    "message_id": 1402072624074326158,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1402451121082994913/latest.png?ex=689e81e3&is=689d3063&hm=1f9ebdbe68557eecc9012a45837be4ebe9e27aa62a3f313d0a545369249e0220&format=webp&quality=lossless&"
+  },
+  "corrupted_kitsune": {
+    "name": "Corrupted Kitsune",
+    "value": "6.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-27T03:26:28.485000+00:00",
+    "message_id": 1398869122288455711,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1398868816758440016/latest.png?ex=689dffdb&is=689cae5b&hm=7aae1a7cb7eb288602298b8fc2ddc757b9f091864bddb7f581b74a6a498a1306&format=webp&quality=lossless%29&"
+  },
+  "silver_monkey": {
+    "name": "Silver Monkey",
+    "value": "10B",
+    "demand": "Medium",
+    "last_updated": "2025-08-03T02:39:23.563000+00:00",
+    "message_id": 1401393988766011493,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1401393830472978522/1000.png?ex=689e9db5&is=689d4c35&hm=5488e3cbfcaaabe8a6480c5889a9fd9706370bfb31e73ab69c770fa83131349b&format=webp&quality=lossless&width=350&height=350&"
+  },
+  "raiju": {
+    "name": "Raiju",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-30T01:10:52.581000+00:00",
+    "message_id": 1399922161430564875,
+    "image_url": "https://media.discordapp.net/attachments/1370460387350286479/1402868024947507281/latest.png?ex=689e0be9&is=689cba69&hm=626cabbb086f57519ecad9db2a4bba02fb641993cd447ae8e6efb91f39789d1e&format=webp&quality=lossless&"
+  },
+  "kappa": {
+    "name": "Kappa",
+    "value": "744T",
+    "demand": "High",
+    "last_updated": "2025-07-28T16:50:38.684000+00:00",
+    "message_id": 1399433886156722326,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1399433758641225850/latest.png?ex=689e13c0&is=689cc240&hm=85a222fdfc67664e6ad1f8443119bb13e6a49724ab357e37d57a7c0a6cbbbcd4&format=webp&quality=lossless&"
+  },
+  "corrupted_kodama": {
+    "name": "Corrupted Kodama",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-08-08T02:30:32.298000+00:00",
+    "message_id": 1403203699806834798,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403203792945807410/latest.png?ex=689e9bde&is=689d4a5e&hm=2082a12e62dc840931ad4ed28708608c7c13525a09a053ae08037e693c96039b&format=webp&quality=lossless&"
+  },
+  "kodama": {
+    "name": "Kodama",
+    "value": "120T",
+    "demand": "Low",
+    "last_updated": "2025-08-08T02:29:23.548000+00:00",
+    "message_id": 1403203411448565842,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403203584660865217/latest.png?ex=689e9bac&is=689d4a2c&hm=fb66a62250c1a2cbfbbc4bd9284d6fbff68184d478f78e31000c003c287bbbe2&format=webp&quality=lossless&"
+  },
+  "iguanodon": {
+    "name": "iguanodon",
+    "value": "10T",
+    "demand": "Low",
+    "last_updated": "2025-07-27T23:17:27.096000+00:00",
+    "message_id": 1399168841426141304,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1399168647003377818/latest.png?ex=689e6e58&is=689d1cd8&hm=7fe17ac4b7b6c985e483dbf3085fdae0aa9069bc2475da41b8cbdf6b3a7c7e75&format=webp&quality=lossless&"
+  },
+  "snail": {
+    "name": "Snail",
+    "value": "350B",
+    "demand": "Low",
+    "last_updated": "2025-07-25T19:50:51.541000+00:00",
+    "message_id": 1398392074969157765,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1398391949613994014/latest.png?ex=689e3dfd&is=689cec7d&hm=37e24349c1d42d239f88cc93d579e023022959a8574e29a8d164756d8ffa6a82&format=webp&quality=lossless&"
+  },
+  "tanuki": {
+    "name": "Tanuki",
+    "value": "85T",
+    "demand": "Medium",
+    "last_updated": "2025-07-24T04:09:38.183000+00:00",
+    "message_id": 1397792820672204914,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1405347562973565029/80.png?ex=689e7f69&is=689d2de9&hm=5e68b604b8348084c01cf00b23faf7af6f4a09ff905179737cc73ba467ebd7fe&format=webp&quality=lossless&"
+  },
+  "giant_ant": {
+    "name": "Giant Ant",
+    "value": "10T",
+    "demand": "Medium",
+    "last_updated": "2025-07-24T03:42:53.364000+00:00",
+    "message_id": 1397786089573322792,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1405347130117460079/latest.png?ex=689e7f01&is=689d2d81&hm=41d9d248a06a8dc7d35b9a9775f55a3385ec8c0bfc7f36e5aa578f21e5cc05f9&format=webp&quality=lossless&"
+  },
+  "shiba_inu": {
+    "name": "Shiba Inu",
+    "value": "85B",
+    "demand": "Medium",
+    "last_updated": "2025-07-22T01:34:58.703000+00:00",
+    "message_id": 1397029123981054063,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1397029042720477294/latest.png?ex=689e8eaf&is=689d3d2f&hm=7395be1f0b6dd7c81757503255e97727448844f4b048c0cdc35454dfcfa4dd01&format=webp&quality=lossless&"
+  },
+  "bee": {
+    "name": "Bee",
+    "value": "500B",
+    "demand": "Medium",
+    "last_updated": "2025-07-22T01:34:12.789000+00:00",
+    "message_id": 1397028931403776082,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1397028780542922844/1000.png?ex=689e8e70&is=689d3cf0&hm=e9eaf40062ef7a1d80ad965cf8c98d5275ce5d23ba1fd4e494cd63701776d4f1&format=webp&quality=lossless&width=817&height=817&"
+  },
+  "dog": {
+    "name": "Dog",
+    "value": "100K",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:33:04.080000+00:00",
+    "message_id": 1397028643217211625,
+    "image_url": "https://cdn.discordapp.com/attachments/1392596655903215677/1397028562602692628/latest.png?ex=689e8e3c&is=689d3cbc&hm=c99eaf67f2b3d92b195fe0fa442afeb0ca97af1dd7a3cfdc8afe63c335e8e873&"
+  },
+  "seagull": {
+    "name": "Seagull",
+    "value": "10M",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:32:06.347000+00:00",
+    "message_id": 1397028401067589815,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1397028306808995840/latest.png?ex=689e8dff&is=689d3c7f&hm=06d29d03d43bdff7ca2e2fa8e8d4ae1e80fa3204dd7fae5e7db172658aab11dd&format=webp&quality=lossless&"
+  },
+  "crab": {
+    "name": "Crab",
+    "value": "1M",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:30:27.868000+00:00",
+    "message_id": 1397027988016595047,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1397027898983977195/latest.png?ex=689e8d9e&is=689d3c1e&hm=90528efb1e2e0a71e1ca42442ae4a7d2de46082c1d2ebc594cb9eba528d716bc&format=webp&quality=lossless&"
+  },
+  "bunny": {
+    "name": "Bunny",
+    "value": "100K",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:28:33.537000+00:00",
+    "message_id": 1397027508477493433,
+    "image_url": "https://media.discordapp.net/attachments/1370092399015100496/1397027631169404928/latest.png?ex=689e8d5e&is=689d3bde&hm=cf74051bb25eb3fcdaa886af4d3654940f29e4effb385439e7384af111e69257&format=webp&quality=lossless&"
+  },
+  "kitsune": {
+    "name": "Kitsune",
+    "value": "52.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-19T17:32:48.865000+00:00",
+    "message_id": 1396183007714607254,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1396182807247716452/latest.png?ex=689e1d91&is=689ccc11&hm=6b0823eab54bc4620f8cb636dd5481c999128c8d167dac2c076c33a03ef34516&format=webp&quality=lossless&"
+  },
+  "ankylosaurus": {
+    "name": "Ankylosaurus",
+    "value": "500T",
+    "demand": "High",
+    "last_updated": "2025-07-18T18:11:15.165000+00:00",
+    "message_id": 1395830293172060311,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1395830198615801937/latest.png?ex=689e26ac&is=689cd52c&hm=f89ff30a2975ee46a34eceeed1804ad7c576d1d8c57986100361d564e5a1a461&format=webp&quality=lossless&"
+  },
+  "brontosaurus": {
+    "name": "Brontosaurus",
+    "value": "1.3Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-18T15:03:46.741000+00:00",
+    "message_id": 1395783113862545499,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1395782863299018813/latest.png?ex=689ea357&is=689d51d7&hm=8fad5f2f9ade9bc4d7557c9427f9eb9cf8174db3bb1c3d8f382ba81a49170d2d&format=webp&quality=lossless&"
+  },
+  "starfish": {
+    "name": "Starfish",
+    "value": "25T",
+    "demand": "High",
+    "last_updated": "2025-07-17T05:37:35.622000+00:00",
+    "message_id": 1395278240796381294,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1395278056939196457/latest.png?ex=689e1eb3&is=689ccd33&hm=69787128c77372384d56fad5b3266c9f8e63a13545357f2a5e3489412c9fbb72&format=webp&quality=lossless&"
+  },
+  "owl": {
+    "name": "Owl",
+    "value": "360T",
+    "demand": "High",
+    "last_updated": "2025-07-17T04:00:23.506000+00:00",
+    "message_id": 1395253779128913952,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1395253660119994388/1000.png?ex=689e07fb&is=689cb67b&hm=716e97151c01cd97358cb04fccbb1900e776d98383d10f21749127d5cb4e624c&format=webp&quality=lossless&width=817&height=817&"
+  },
+  "blood_hedgehog": {
+    "name": "Blood hedgehog",
+    "value": "150T",
+    "demand": "High",
+    "last_updated": "2025-07-17T02:39:13.527000+00:00",
+    "message_id": 1395233352956645396,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1395233213559083110/latest.png?ex=689e9db0&is=689d4c30&hm=5dd07f6872bbabee9a12e0713410849025428fa4b5b7d13753a7cdcd8c5ccd51&format=webp&quality=lossless&"
+  },
+  "capybara": {
+    "name": "Capybara",
+    "value": "650T",
+    "demand": "High",
+    "last_updated": "2025-07-15T23:06:43.798000+00:00",
+    "message_id": 1394817488851566712,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1395187358600658975/latest.png?ex=689e72fb&is=689d217b&hm=bc428c18a2efb6a79ba0583249c47bc55297370e1655439d36c6b32988c2a2b7&format=webp&quality=lossless&"
+  },
+  "triceratops": {
+    "name": "Triceratops",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1392221938071638146/latest.png?ex=689257b8&is=68910638&hm=b3f3c88adc58e43216f09b7437d7a00867f5f6a2e6640cb9fa6d47b818fd114c&format=webp&quality=lossless&"
+  },
+  "lossless\nt": {
+    "name": "lossless\nT",
+    "value": "Rex-9.25Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\nraptor": {
+    "name": "lossless\nRaptor",
+    "value": "250T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\nstegosaurus": {
+    "name": "lossless\nStegosaurus",
+    "value": "50T",
+    "demand": "Low",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\nbear_bee": {
+    "name": "lossless\nBear Bee",
+    "value": "460T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "pterodactyl": {
+    "name": "Pterodactyl",
+    "value": "150T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1392221938071638146/latest.png?ex=689257b8&is=68910638&hm=b3f3c88adc58e43216f09b7437d7a00867f5f6a2e6640cb9fa6d47b818fd114c&format=webp&quality=lossless&"
+  },
+  "lossless\nblood_kiwi": {
+    "name": "lossless\nBlood Kiwi",
+    "value": "250T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\nspinosaurus": {
+    "name": "lossless\nSpinosaurus",
+    "value": "11Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\nbald_eagle": {
+    "name": "lossless\nBald Eagle",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\ngolden_lab": {
+    "name": "lossless\nGolden Lab",
+    "value": "1M",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\npetal_bee": {
+    "name": "lossless\nPetal Bee",
+    "value": "250T",
+    "demand": "Low",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\necho_frog": {
+    "name": "lossless\nEcho Frog",
+    "value": "300T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\ndilophosaurus": {
+    "name": "lossless\nDilophosaurus",
+    "value": "1.2Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "lossless\nnight_owl": {
+    "name": "lossless\nNight Owl",
+    "value": "900T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045
+  },
+  "moon_cat": {
+    "name": "Moon cat",
+    "value": "700T",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": "https://cdn.discordapp.com/attachments/1391481097530904616/1391485225602781285/1000.png?ex=689e2a1a&is=689cd89a&hm=cc066ec0f4d6a85d4bea4b136fc6f39c6a4e720e78f5e299293189ad572a73f0&"
+  },
+  "seal": {
+    "name": "Seal",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": "https://cdn.discordapp.com/attachments/1391481097530904616/1391485225602781285/1000.png?ex=68924c9a&is=6890fb1a&hm=f77719ac3f3078e7c3638d34dc36c443eaf978db7660f975ddced17182740460&"
+  },
+  "lossless\ntoucan": {
+    "name": "lossless\nToucan",
+    "value": "260T",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894
+  },
+  "lossless\npraying_mantis": {
+    "name": "lossless\nPraying Mantis",
+    "value": "50T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894
+  },
+  "panda": {
+    "name": "Panda",
+    "value": "460T",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": "https://cdn.discordapp.com/attachments/1391481097530904616/1391485225602781285/1000.png?ex=68924c9a&is=6890fb1a&hm=f77719ac3f3078e7c3638d34dc36c443eaf978db7660f975ddced17182740460&"
+  },
+  "lossless\nmoth": {
+    "name": "lossless\nMoth",
+    "value": "30T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894
+  },
+  "lossless\nblood_owl": {
+    "name": "lossless\nBlood Owl",
+    "value": "1.5Q",
+    "demand": "Extremely High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894
+  },
+  "disco_bee": {
+    "name": "Disco bee",
+    "value": "17.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391483971606548480/LpGP8wozXWYAAAAASUVORK5CYII.png?ex=68924b6f&is=6890f9ef&hm=4915fe3e1d875370f18bb69656765c916701453a27f07f4c6b7835fad45aea0c&format=webp&quality=lossless&"
+  },
+  "lossless\nraccoon": {
+    "name": "lossless\nRaccoon",
+    "value": "26.5Q",
+    "demand": "Extremely High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "lossless\nfennec_fox": {
+    "name": "lossless\nFennec Fox",
+    "value": "14Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "lossless\nbutterfly": {
+    "name": "lossless\nButterfly",
+    "value": "15.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "lossless\nmimic_octopus": {
+    "name": "lossless\nMimic octopus",
+    "value": "9Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "dragon_fly": {
+    "name": "Dragon fly",
+    "value": "6.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391483971606548480/LpGP8wozXWYAAAAASUVORK5CYII.png?ex=68924b6f&is=6890f9ef&hm=4915fe3e1d875370f18bb69656765c916701453a27f07f4c6b7835fad45aea0c&format=webp&quality=lossless&"
+  },
+  "queen_bee": {
+    "name": "Queen bee",
+    "value": "4.25Q",
+    "demand": "Low",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "polar_bear": {
+    "name": "Polar bear",
+    "value": "100T",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "lossless\nchicken_zombie": {
+    "name": "lossless\nChicken Zombie",
+    "value": "2.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "lossless\nturtle": {
+    "name": "lossless\nTurtle",
+    "value": "300T",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "lossless\nred_fox": {
+    "name": "lossless\nRed Fox",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "cooked_owl": {
+    "name": "Cooked owl",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "lossless\nhydracinth_macaw": {
+    "name": "lossless\nHydracinth Macaw",
+    "value": "70T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "lossless\nscarlet_macaw": {
+    "name": "lossless\nScarlet Macaw",
+    "value": "325T",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642
+  },
+  "raptor": {
+    "name": "Raptor",
+    "value": "250T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1392221938071638146/latest.png?ex=689257b8&is=68910638&hm=b3f3c88adc58e43216f09b7437d7a00867f5f6a2e6640cb9fa6d47b818fd114c&format=webp&quality=lossless&"
+  },
+  "stegosaurus": {
+    "name": "Stegosaurus",
+    "value": "50T",
+    "demand": "Low",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1392221938071638146/latest.png?ex=689257b8&is=68910638&hm=b3f3c88adc58e43216f09b7437d7a00867f5f6a2e6640cb9fa6d47b818fd114c&format=webp&quality=lossless&"
+  },
+  "bear_bee": {
+    "name": "Bear Bee",
+    "value": "460T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1392221938071638146/latest.png?ex=689257b8&is=68910638&hm=b3f3c88adc58e43216f09b7437d7a00867f5f6a2e6640cb9fa6d47b818fd114c&format=webp&quality=lossless&"
+  },
+  "blood_kiwi": {
+    "name": "Blood Kiwi",
+    "value": "250T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1392221938071638146/latest.png?ex=689257b8&is=68910638&hm=b3f3c88adc58e43216f09b7437d7a00867f5f6a2e6640cb9fa6d47b818fd114c&format=webp&quality=lossless&"
+  },
+  "spinosaurus": {
+    "name": "Spinosaurus",
+    "value": "11Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "bald_eagle": {
+    "name": "Bald Eagle",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "golden_lab": {
+    "name": "Golden Lab",
+    "value": "1M",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "petal_bee": {
+    "name": "Petal Bee",
+    "value": "250T",
+    "demand": "Low",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "echo_frog": {
+    "name": "Echo Frog",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "dilophosaurus": {
+    "name": "Dilophosaurus",
+    "value": "1.2Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "night_owl": {
+    "name": "Night Owl",
+    "value": "900T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "toucan": {
+    "name": "Toucan",
+    "value": "260T",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": "https://cdn.discordapp.com/attachments/1391481097530904616/1391485225602781285/1000.png?ex=68924c9a&is=6890fb1a&hm=f77719ac3f3078e7c3638d34dc36c443eaf978db7660f975ddced17182740460&"
+  },
+  "praying_mantis": {
+    "name": "Praying Mantis",
+    "value": "50T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391485746116038677/1000.png?ex=689e2a96&is=689cd916&hm=9f498eaf7e8f55b02577b15edb0bfd413feb4f7724097796fa579bcd9ba10216&format=webp&quality=lossless&width=817&height=817&"
+  },
+  "moth": {
+    "name": "Moth",
+    "value": "30T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": "https://cdn.discordapp.com/attachments/1391481097530904616/1391485225602781285/1000.png?ex=68924c9a&is=6890fb1a&hm=f77719ac3f3078e7c3638d34dc36c443eaf978db7660f975ddced17182740460&"
+  },
+  "blood_owl": {
+    "name": "Blood Owl",
+    "value": "1.5Q",
+    "demand": "Extremely High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "raccoon": {
+    "name": "Raccoon",
+    "value": "26.5Q",
+    "demand": "Extremely High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391482991460618392/latest.png?ex=68924a85&is=6890f905&hm=6384182beb0ca91323402d6b5d75419ec96987fd75b44b6a1ed8f1b5376d70c8&format=webp&quality=lossless&"
+  },
+  "fennec_fox": {
+    "name": "Fennec Fox",
+    "value": "14Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391483064944951456/latest.png?ex=68924a97&is=6890f917&hm=1628316051dc56da8f8b9e8b2e2e6b7f41f6077d16a55bbc870be79a82132b88&format=webp&quality=lossless&"
+  },
+  "butterfly": {
+    "name": "Butterfly",
+    "value": "15.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391483255416422411/latest.png?ex=68924ac4&is=6890f944&hm=e0d92f63ad921fb067fff93f25e540af6851da45d7c88bf13f3761ae2d52fc89&format=webp&quality=lossless&"
+  },
+  "mimic_octopus": {
+    "name": "Mimic octopus",
+    "value": "9Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": "https://media.discordapp.net/attachments/1391481097530904616/1391483444478869565/latest.png?ex=68924af1&is=6890f971&hm=ddc205b2b4aaa231b386efd21451d39977542a96b8367559cc8ba98b63e8d353&format=webp&quality=lossless&width=1089&height=817&"
+  },
+  "chicken_zombie": {
+    "name": "Chicken Zombie",
+    "value": "2.5Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "turtle": {
+    "name": "Turtle",
+    "value": "300T",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "red_fox": {
+    "name": "Red Fox",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "hydracinth_macaw": {
+    "name": "Hydracinth Macaw",
+    "value": "70T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "scarlet_macaw": {
+    "name": "Scarlet Macaw",
+    "value": "325T",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "gorilla_chef": {
+    "name": "Gorilla Chef",
+    "value": "750T",
+    "demand": "Medium",
+    "last_updated": "2025-08-11T01:17:11.511000+00:00",
+    "message_id": 1404272405165117470,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1404272302874431628/latest.png?ex=689e8a7f&is=689d38ff&hm=b7cb18c051850eb63b0f4a4931e56b8edb9f15a07f73643aa9b932a7aea42ad9&format=webp&quality=lossless&"
+  },
+  "ostrich": {
+    "name": "Ostrich",
+    "value": "125T",
+    "demand": "Medium",
+    "last_updated": "2025-08-11T01:10:56.143000+00:00",
+    "message_id": 1404270830757871749,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1404270750096949248/latest.png?ex=689e890c&is=689d378c&hm=9535cb47ce59ec17c4c095e8d9e10391910911d9817bec5c9fa8a4b1f5f954d1&format=webp&quality=lossless&"
+  },
+  "junkbot": {
+    "name": "JunkBot",
+    "value": "500T",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T17:00:07.049000+00:00",
+    "message_id": 1404147312304984155,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1404147118142259301/latest.png?ex=689e15e8&is=689cc468&hm=47caaa84fb750ba37e7af4be0a9c88f593878ceff6e3d8a4d3468f6a6c0e654b&format=webp&quality=lossless&"
+  },
+  "brown_mouse": {
+    "name": "Brown Mouse",
+    "value": "200B",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:28:32.537000+00:00",
+    "message_id": 1403927973223993374,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403927899421282465/latest.png?ex=689e9b3e&is=689d49be&hm=07c33e1832ce46c628ccc5c6534b2c17abcefe207f6bda057ef87b09a357782f&format=webp&quality=lossless&"
+  },
+  "nihonzaru": {
+    "name": "Nihonzaru",
+    "value": "200T",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:24:30.402000+00:00",
+    "message_id": 1403926957636456478,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403926870051000410/latest.png?ex=689e9a49&is=689d48c9&hm=a9b0473545c61ad75e8d8e685e853d149af32a9e57470031869e502d61a43e90&format=webp&quality=lossless&"
+  },
+  "lobster_thermidor": {
+    "name": "Lobster Thermidor",
+    "value": "7Q",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:10:44.465000+00:00",
+    "message_id": 1403923493405462631,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403923361645465771/latest.png?ex=689e9705&is=689d4585&hm=0a993bd62f133366af92afe2e8a61d05aa65d11c2b5c6c135c15f31187716d1e&format=webp&quality=lossless&"
+  },
+  "flamingo": {
+    "name": "Flamingo",
+    "value": "10B",
+    "demand": "Low",
+    "last_updated": "2025-08-10T02:08:00.134000+00:00",
+    "message_id": 1403922804151287970,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403922700296126464/latest.png?ex=689e9667&is=689d44e7&hm=55a8222c673d8ece237f6289e64271b404517f86f5909cd2e9ef39b52368521f&format=webp&quality=lossless&"
+  },
+  "sunny_side_chicken": {
+    "name": "Sunny Side Chicken",
+    "value": "20B",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:05:24.862000+00:00",
+    "message_id": 1403922152893190304,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403922191313145967/80.png?ex=689e95ee&is=689d446e&hm=2f0930af4e8a0db5e82223a6bdabf16e5dbd459ef16f06e13a77e61545f44a9d&format=webp&quality=lossless&"
+  },
+  "bacon_pig": {
+    "name": "Bacon Pig",
+    "value": "50B",
+    "demand": "Low",
+    "last_updated": "2025-08-10T02:04:40.777000+00:00",
+    "message_id": 1403921967987560448,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403921801376956527/latest.png?ex=689e9591&is=689d4411&hm=d2c97d55c8c11d9db8da9631835d3d00d82bf215a679f82d0f0c89c0e8ae876f&format=webp&quality=lossless&"
+  },
+  "pack_bee": {
+    "name": "Pack Bee",
+    "value": "500T",
+    "demand": "Medium",
+    "last_updated": "2025-08-09T07:55:46.265000+00:00",
+    "message_id": 1403647935182278687,
+    "image_url": "https://media.discordapp.net/attachments/1378099122497785976/1403921323981279252/latest.png?ex=689e951f&is=689d439f&hm=ed9dea519dd8742d0f4abcb4f9fdd2b4a739b7a40bef46121e2837e85aa6e954&format=webp&quality=lossless&"
+  },
+  "koi": {
+    "name": "Koi",
+    "value": "30T",
+    "demand": "Medium",
+    "last_updated": "2025-08-07T17:44:41.976000+00:00",
+    "message_id": 1403071368165064865,
+    "image_url": "https://media.discordapp.net/attachments/1370460387350286479/1403071273252163605/latest.png?ex=689e2073&is=689ccef3&hm=a0b47410470c24e566faaa2111a15024f3e2ee1f335f4ccce201cefdd33c1a0c&format=webp&quality=lossless&"
+  },
+  "spaghetti_sloth": {
+    "name": "Spaghetti Sloth",
+    "value": "1.25Q",
+    "demand": "Medium",
+    "last_updated": "2025-08-06T17:42:20.068000+00:00",
+    "message_id": 1402708385094176911,
+    "image_url": "https://media.discordapp.net/attachments/1370460387350286479/1402708244002111618/latest.png?ex=689e1fda&is=689cce5a&hm=e6429ee285b8c008528f746b4e3680d094d95c8b06c2f3f004600977e4204cc5&format=webp&quality=lossless&"
+  }
+}
